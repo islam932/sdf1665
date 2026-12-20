@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قفل الإعدادات</string>
+    <string name="service_description">يراقب فتح تطبيق الإعدادات فقط ويعرض شاشة القفل قبل ما يظهر. لا يقرأ أي محتوى ولا يرسل أي بيانات، والتطبيق بدون صلاحية إنترنت أصلا.</string>
+</resources>
